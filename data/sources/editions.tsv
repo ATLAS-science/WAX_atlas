@@ -1,0 +1,5 @@
+# One row per edition of WAX. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2015	0	pldi	June 13, 2015	Portland, OR, USA	https://sampa.cs.washington.edu/wax2015/program.html
+2	2016	0	asplos	April 3, 2016	Atlanta, GA, USA	https://approximate.computer/wax2016/program/
+3	2019	0	pldi	June 22, 2019	Phoenix, AZ, USA	https://pldi19.sigplan.org/home/WAX-2019

@@ -1,0 +1,59 @@
+edition,year,kind,title,people,session,track,programme
+1,2015,session,Organizers,,,,wax2015.txt
+1,2015,talk,Organizing committee,Emery D. Berger (organizer); Luis Ceze (organizer); Kathryn S. McKinley (organizer); Adrian Sampson (organizer); Ben Zorn (organizer),Organizers,,wax2015.txt
+1,2015,session,Programme,,,,wax2015.txt
+1,2015,paper,Statistical Information Processing: Extending the Limits of Approximate Computing,Sharad Malik; Naveen Verma; Subhasish Mitra; Naresh R. Shanbhag,Programme,,wax2015.txt
+1,2015,paper,Approximating Outside the Processor,Phillip Stanley-Marbell; Martin C. Rinard,Programme,,wax2015.txt
+1,2015,paper,Approximating with Input Level Granularity,Parker Hill; Michael A. Laurenzano; Mehrzad Samadi; Scott A. Mahlke; Jason Mars; Lingjia Tang,Programme,,wax2015.txt
+1,2015,talk,"People are Approximate, Too",Emery D. Berger,Programme,,wax2015.txt
+1,2015,talk,Ground-Truth Quality,Adrian Sampson,Programme,,wax2015.txt
+1,2015,talk,Approximate Computation with Topaz,Sara Achour,Programme,,wax2015.txt
+1,2015,talk,Programming Uncertain <T>hings,Kathryn S. McKinley,Programme,,wax2015.txt
+1,2015,talk,Exploring Goal-Oriented Adaptive Language (GOAL) Computing in Parallel GPU Architectures,Dan Connors,Programme,,wax2015.txt
+1,2015,talk,"Deterministic, Compile-Time Quality of Result Computation for Approximate Programs",Kendall Stewart,Programme,,wax2015.txt
+1,2015,talk,Mithra: Controlling Quality Tradeoffs in Approximate Acceleration,Hadi Esmaeilzadeh,Programme,,wax2015.txt
+1,2015,talk,Axilog: Language Support for Approximate Hardware Design,Hadi Esmaeilzadeh,Programme,,wax2015.txt
+1,2015,talk,Disciplined Inconsistency: Managing Disorder in Weakly Consistent Distributed Systems,James Bornholt,Programme,,wax2015.txt
+1,2015,talk,Why Are We So Afraid of Bad Quality?,Luis Ceze,Programme,,wax2015.txt
+1,2015,talk,Preventing Skynet (or at least understanding why it happened),Ben Zorn,Programme,,wax2015.txt
+1,2015,paper,Towards Automated Differential Program Verification for Approximate Computing,Shuvendu K. Lahiri; Zvonimir Rakamaric,Programme,,wax2015.txt
+1,2015,paper,ACOCO: Adaptive Coding for Approximate Computing on Faulty Memories,Chu-Hsiang Huang; Yao Li; Lara Dolecek,Programme,,wax2015.txt
+1,2015,paper,REACT: A Framework for Rapid Exploration of Approximate Computing Techniques,Mark Wyse; Andre Baixo; Thierry Moreau; Bill Zorn; James Bornholt; Adrian Sampson; Luis Ceze; Mark Oskin,Programme,,wax2015.txt
+1,2015,paper,Colony of NPUs: Scaling the Efficiency of Neural Accelerators,Babak Zamirai; Daya Shanker Khudia; Mehrzad Samadi; Scott A. Mahlke,Programme,,wax2015.txt
+1,2015,paper,Texture Cache Approximation on GPUs,Mark Sutherland; Joshua San Miguel; Natalie D. Enright Jerger,Programme,,wax2015.txt
+1,2015,paper,Approximate Program Synthesis,James Bornholt; Emina Torlak; Luis Ceze; Dan Grossman,Programme,,wax2015.txt
+2,2016,session,Organizers,,,,wax2016.txt
+2,2016,talk,Organizing committee,Adrian Sampson (organizer); Luis Ceze (organizer); Hadi Esmaeilzadeh (organizer); Ben Zorn (organizer),Organizers,,wax2016.txt
+2,2016,session,Programme,,,,wax2016.txt
+2,2016,keynote,Continuous Mobile Vision: Why and How to Perform Computer Vision on Video from a Wearable Device,Matthai Philipose,Programme,,wax2016.txt
+2,2016,keynote,"A Look at the Hardware: What Can Approximation Buy Us, and How Can We Cash In?",Naveen Verma,Programme,,wax2016.txt
+2,2016,talk,Approximate Computing for Energy-Harvesting Sensor Nodes,Armin Alaghi,Programme,,wax2016.txt
+2,2016,talk,The Human Processing Unit (HPU) as a New Approximate Computing Substrate,Yuhao Zhu,Programme,,wax2016.txt
+2,2016,talk,AxGames: Towards Crowdsourcing Quality Target Determination in Approximate Computing,Jongse Park,Programme,,wax2016.txt
+2,2016,talk,CloudApp: Approximate Cloud Store for Multimedia,Djordje Jevdjic,Programme,,wax2016.txt
+2,2016,paper,Synthesis of Quality Configurable Systems,Seogoo Lee; Behzad Boroujerdian; Lizy K. John; Andreas Gerstlauer,Programme,,wax2016.txt
+2,2016,paper,Approximate Flash Storage: A Feasibility Study,Amir Rahmati; Matthew Hicks; Atul Prakash,Programme,,wax2016.txt
+2,2016,paper,Approximate Computing and Microfluidic Cooling for Enhanced Machine Learning,Hardik Sharma; William Wahby; Thomas Sarvey; Muhannad S. Bakir; Hadi Esmaeilzadeh,Programme,,wax2016.txt
+2,2016,paper,WoCMan: Harnessing the Wisdom of the Crowds for High-Quality Estimates,Daniel W. Barowy; Emery D. Berger; Daniel G. Goldstein; Siddharth Suri,Programme,,wax2016.txt
+2,2016,paper,Approximate and Noisy Computing: Connections to the Information-Theory World,Frederic Sala; Clayton Schoeny; Lara Dolecek,Programme,,wax2016.txt
+2,2016,paper,The Case for Compulsory Approximation,Adrian Sampson,Programme,,wax2016.txt
+2,2016,talk,Approximate Sensing: Bringing Approximation to the Source,Mark Buckler,Programme,,wax2016.txt
+2,2016,talk,End-to-end Quality Control in Approximate Computing,Yuhao Zhu,Programme,,wax2016.txt
+2,2016,talk,Disciplined Inconsistency,Luis Ceze,Programme,,wax2016.txt
+2,2016,talk,We Need a Handle on Approximate Computing Now!,Ben Zorn,Programme,,wax2016.txt
+2,2016,paper,Overcoming the Data-flow Limit on Parallelism with Structural Approximation,Vignesh Balaji; Brandon Lucia; Radu Marculescu,Programme,,wax2016.txt
+2,2016,paper,CPSA: Compute Precisely Store Approximately,Animesh Jain; Parker Hill; Michael A. Laurenzano; Md E. Haque; Muneeb Khan; Scott A. Mahlke; Lingjia Tang; Jason Mars,Programme,,wax2016.txt
+2,2016,paper,DOT APPROX: Making a Case for Dynamic Online Training for Function Approximation Techniques,Aurangzeb; Rudolf Eigenmann,Programme,,wax2016.txt
+2,2016,paper,Statistical Error Bounds for Data Parallel Applications,Parker Hill; Michael A. Laurenzano; Babak Zamirai; Mehrzad Samadi; Scott A. Mahlke; Jason Mars; Lingjia Tang,Programme,,wax2016.txt
+2,2016,paper,Approximating to the Last Bit,Thierry Moreau; Adrian Sampson; Luis Ceze; Mark Oskin,Programme,,wax2016.txt
+2,2016,paper,Towards more Precision in Approximate Computing,Radha Venkatagiri; Abdulrahman Mahmoud; Sarita V. Adve,Programme,,wax2016.txt
+3,2019,session,Organizers,,,,wax2019.txt
+3,2019,talk,Organizing committee,Ulya R. Karpuzcu (organizer); Michael Carbin (organizer); Luis Ceze (organizer); Hadi Esmaeilzadeh (organizer); Sasa Misailovic (organizer); Adrian Sampson (organizer),Organizers,,wax2019.txt
+3,2019,session,Programme,,,,wax2019.txt
+3,2019,keynote,Keynote by Song Han,Song Han,Programme,,wax2019.txt
+3,2019,paper,NAP: Noise-Based Sensitivity Analysis for Programs,Jesse Michel; Sahil Verma; Benjamin Sherman; Michael Carbin,Programme,,wax2019.txt
+3,2019,paper,Approximate Checkers,Abdulrahman Mahmoud; Paul Reckamp; Panqiu Tang; Christopher W. Fletcher; Sarita V. Adve,Programme,,wax2019.txt
+3,2019,paper,"Co-Optimization of Optics, Architecture, and Vision Algorithms",Samuel Triest; Daniel Nikolov; Jannick Rolland; Yuhao Zhu,Programme,,wax2019.txt
+3,2019,paper,Identifying Optimal Parameters for Approximate Randomized Algorithms,Vimuth Fernando; Keyur Joshi; Darko Marinov; Sasa Misailovic,Programme,,wax2019.txt
+3,2019,invited,Invited talk by Yipeng Huang,Yipeng Huang,Programme,,wax2019.txt
+3,2019,invited,Invited talk by Yongjoo Park,Yongjoo Park,Programme,,wax2019.txt

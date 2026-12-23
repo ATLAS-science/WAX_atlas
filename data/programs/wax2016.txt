@@ -1,0 +1,28 @@
+# WAX 2016, held with ASPLOS 2016
+# source: https://approximate.computer/wax2016/program/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Adrian Sampson {Adrian Sampson Dblpcfxebgb} [organizer]; Luis Ceze {Luis Ceze Dblpjfxfcgd} [organizer]; Hadi Esmaeilzadeh {Hadi Esmaeilzadeh Dblpaaxiaj} [organizer]; Ben Zorn {Ben Zorn Dblpzxbgzorn} [organizer]
+@session Programme | 
+@keynote Continuous Mobile Vision: Why and How to Perform Computer Vision on Video from a Wearable Device | Matthai Philipose {Matthai Philipose Dblppxmphilipose}
+@keynote A Look at the Hardware: What Can Approximation Buy Us, and How Can We Cash In? | Naveen Verma {Naveen Verma Dblpjaxccfc}
+@talk Approximate Computing for Energy-Harvesting Sensor Nodes | Armin Alaghi {Armin Alaghi Dblpddxbji}
+@talk The Human Processing Unit (HPU) as a New Approximate Computing Substrate | Yuhao Zhu {Yuhao Zhu Dblphcxidbeyb}
+@talk AxGames: Towards Crowdsourcing Quality Target Determination in Approximate Computing | Jongse Park {Jongse Park Dblpbbfxfjfc}
+@talk CloudApp: Approximate Cloud Store for Multimedia | Djordje Jevdjic {Djordje Jevdjic Dblpjhxbbaci}
+Synthesis of Quality Configurable Systems | Seogoo Lee {Seogoo Lee Dblpbdhxjcfg}; Behzad Boroujerdian {Behzad Boroujerdian Dblpbjjxigch}; Lizy K. John {Lizy K. John Dblpjxlizykurianjohn}; Andreas Gerstlauer {Andreas Gerstlauer Dblpjgxcjfb}
+Approximate Flash Storage: A Feasibility Study | Amir Rahmati {Amir Rahmati Dblpbcfxadfi}; Matthew Hicks {Matthew Hicks Dblpajxcdde}; Atul Prakash
+Approximate Computing and Microfluidic Cooling for Enhanced Machine Learning | Hardik Sharma {Hardik Sharma Dblpbhdxjibe}; William Wahby {William Wahby Dblpbdjxgcec}; Thomas Sarvey; Muhannad S. Bakir {Muhannad S. Bakir Dblpfcxhdfh}; Hadi Esmaeilzadeh {Hadi Esmaeilzadeh Dblpaaxiaj}
+WoCMan: Harnessing the Wisdom of the Crowds for High-Quality Estimates | Daniel W. Barowy {Daniel W. Barowy Dblpbcaxcajb}; Emery D. Berger {Emery D. Berger Dblpjixeeih}; Daniel G. Goldstein {Daniel G. Goldstein Dblpegxjhae}; Siddharth Suri {Siddharth Suri Dblpjgxdfgd}
+Approximate and Noisy Computing: Connections to the Information-Theory World | Frederic Sala {Frederic Sala Dblpbddxdgac}; Clayton Schoeny {Clayton Schoeny Dblpbgbxijbe}; Lara Dolecek {Lara Dolecek Dblpdfxdgja}
+The Case for Compulsory Approximation | Adrian Sampson {Adrian Sampson Dblpcfxebgb}
+@talk Approximate Sensing: Bringing Approximation to the Source | Mark Buckler {Mark Buckler Dblpbdfxihab}
+@talk End-to-end Quality Control in Approximate Computing | Yuhao Zhu {Yuhao Zhu Dblphcxidbeyb}
+@talk Disciplined Inconsistency | Luis Ceze {Luis Ceze Dblpjfxfcgd}
+@talk We Need a Handle on Approximate Computing Now! | Ben Zorn {Ben Zorn Dblpzxbgzorn}
+Overcoming the Data-flow Limit on Parallelism with Structural Approximation | Vignesh Balaji {Vignesh Balaji Dblpbjfxgeee}; Brandon Lucia {Brandon Lucia Dblpbixgiab}; Radu Marculescu {Radu Marculescu Dblpiixdeje}
+CPSA: Compute Precisely Store Approximately | Animesh Jain {Animesh Jain Dblpbfexcjfj}; Parker Hill {Parker Hill Dblpbiaxicbb}; Michael A. Laurenzano {Michael A. Laurenzano Dblpcjxfefj}; Md E. Haque {Md E. Haque Dblpcgexciab}; Muneeb Khan {Muneeb Khan Dblpbccxjjhe}; Scott A. Mahlke {Scott A. Mahlke Dblpmxsamahlke}; Lingjia Tang {Lingjia Tang Dblpdfxbege}; Jason Mars {Jason Mars Dblpeixghjg}
+DOT APPROX: Making a Case for Dynamic Online Training for Function Approximation Techniques | Aurangzeb; Rudolf Eigenmann {Rudolf Eigenmann Dblpexrudolfeigenmann}
+Statistical Error Bounds for Data Parallel Applications | Parker Hill {Parker Hill Dblpbiaxicbb}; Michael A. Laurenzano {Michael A. Laurenzano Dblpcjxfefj}; Babak Zamirai {Babak Zamirai Dblpbgcxjjid}; Mehrzad Samadi {Mehrzad Samadi Dblpeexjcfg}; Scott A. Mahlke {Scott A. Mahlke Dblpmxsamahlke}; Jason Mars {Jason Mars Dblpeixghjg}; Lingjia Tang {Lingjia Tang Dblpdfxbege}
+Approximating to the Last Bit | Thierry Moreau {Thierry Moreau Dblpihxdbdf}; Adrian Sampson {Adrian Sampson Dblpcfxebgb}; Luis Ceze {Luis Ceze Dblpjfxfcgd}; Mark Oskin {Mark Oskin Dblpoxmarkoskin}
+Towards more Precision in Approximate Computing | Radha Venkatagiri {Radha Venkatagiri Dblpbeixjfih}; Abdulrahman Mahmoud {Abdulrahman Mahmoud Dblpbcgxahai}; Sarita V. Adve {Sarita V. Adve Dblpjhxebib}

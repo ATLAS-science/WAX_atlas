@@ -1,0 +1,26 @@
+# WAX 2015, held with PLDI 2015
+# source: https://sampa.cs.washington.edu/wax2015/program.html (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Emery D. Berger {Emery D. Berger Dblpjixeeih} [organizer]; Luis Ceze {Luis Ceze Dblpjfxfcgd} [organizer]; Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley} [organizer]; Adrian Sampson {Adrian Sampson Dblpcfxebgb} [organizer]; Ben Zorn {Ben Zorn Dblpzxbgzorn} [organizer]
+@session Programme | 
+Statistical Information Processing: Extending the Limits of Approximate Computing | Sharad Malik {Sharad Malik Dblphjxgjde}; Naveen Verma {Naveen Verma Dblpjaxccfc}; Subhasish Mitra {Subhasish Mitra Dblpdaxefgb}; Naresh R. Shanbhag {Naresh R. Shanbhag Dblphcxgdba}
+Approximating Outside the Processor | Phillip Stanley-Marbell {Phillip Stanley-Marbell Dblphcxeigb}; Martin C. Rinard {Martin C. Rinard Dblprxmartincrinard}
+Approximating with Input Level Granularity | Parker Hill {Parker Hill Dblpbiaxicbb}; Michael A. Laurenzano {Michael A. Laurenzano Dblpcjxfefj}; Mehrzad Samadi {Mehrzad Samadi Dblpeexjcfg}; Scott A. Mahlke {Scott A. Mahlke Dblpmxsamahlke}; Jason Mars {Jason Mars Dblpeixghjg}; Lingjia Tang {Lingjia Tang Dblpdfxbege}
+@talk People are Approximate, Too | Emery D. Berger {Emery D. Berger Dblpjixeeih}
+@talk Ground-Truth Quality | Adrian Sampson {Adrian Sampson Dblpcfxebgb}
+@talk Approximate Computation with Topaz | Sara Achour {Sara Achour Dblpbfcxfief}
+@talk Programming Uncertain <T>hings | Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}
+@talk Exploring Goal-Oriented Adaptive Language (GOAL) Computing in Parallel GPU Architectures | Dan Connors {Dan Connors Dblpcxdanielaconnors}
+@talk Deterministic, Compile-Time Quality of Result Computation for Approximate Programs | Kendall Stewart {Kendall Stewart Dblpcchxeccb}
+@talk Mithra: Controlling Quality Tradeoffs in Approximate Acceleration | Hadi Esmaeilzadeh {Hadi Esmaeilzadeh Dblpaaxiaj}
+@talk Axilog: Language Support for Approximate Hardware Design | Hadi Esmaeilzadeh {Hadi Esmaeilzadeh Dblpaaxiaj}
+@talk Disciplined Inconsistency: Managing Disorder in Weakly Consistent Distributed Systems | James Bornholt {James Bornholt Dblpbecxdcai}
+@talk Why Are We So Afraid of Bad Quality? | Luis Ceze {Luis Ceze Dblpjfxfcgd}
+@talk Preventing Skynet (or at least understanding why it happened) | Ben Zorn {Ben Zorn Dblpzxbgzorn}
+Towards Automated Differential Program Verification for Approximate Computing | Shuvendu K. Lahiri {Shuvendu K. Lahiri Dblpdcxcjad}; Zvonimir Rakamaric {Zvonimir Rakamaric Dblpdbxeefi}
+ACOCO: Adaptive Coding for Approximate Computing on Faulty Memories | Chu-Hsiang Huang {Chu-Hsiang Huang Dblpjexibjh}; Yao Li {Yao Li Dblpjgxbdyh}; Lara Dolecek {Lara Dolecek Dblpdfxdgja}
+REACT: A Framework for Rapid Exploration of Approximate Computing Techniques | Mark Wyse {Mark Wyse Dblpbgaxaghe}; Andre Baixo {Andre Baixo Dblpbeexeijc}; Thierry Moreau {Thierry Moreau Dblpihxdbdf}; Bill Zorn {Bill Zorn Dblpcdcxdbdg}; James Bornholt {James Bornholt Dblpbecxdcai}; Adrian Sampson {Adrian Sampson Dblpcfxebgb}; Luis Ceze {Luis Ceze Dblpjfxfcgd}; Mark Oskin {Mark Oskin Dblpoxmarkoskin}
+Colony of NPUs: Scaling the Efficiency of Neural Accelerators | Babak Zamirai {Babak Zamirai Dblpbgcxjjid}; Daya Shanker Khudia {Daya Shanker Khudia Dblpeixbaggb}; Mehrzad Samadi {Mehrzad Samadi Dblpeexjcfg}; Scott A. Mahlke {Scott A. Mahlke Dblpmxsamahlke}
+Texture Cache Approximation on GPUs | Mark Sutherland {Mark Sutherland Dblpbeixeacf}; Joshua San Miguel {Joshua San Miguel Dblpbfhxchhe}; Natalie D. Enright Jerger {Natalie D. Enright Jerger Dblpgbxfeic}
+Approximate Program Synthesis | James Bornholt {James Bornholt Dblpbecxdcai}; Emina Torlak {Emina Torlak Dblpffxbefh}; Luis Ceze {Luis Ceze Dblpjfxfcgd}; Dan Grossman {Dan Grossman Dblpgxdangrossman}
