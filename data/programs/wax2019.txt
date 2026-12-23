@@ -1,0 +1,13 @@
+# WAX 2019, held with PLDI 2019
+# source: https://pldi19.sigplan.org/home/WAX-2019 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Ulya R. Karpuzcu {Ulya R. Karpuzcu Dblpijxfjdc} [organizer]; Michael Carbin {Michael Carbin Dblpahxdbbj} [organizer]; Luis Ceze {Luis Ceze Dblpjfxfcgd} [organizer]; Hadi Esmaeilzadeh {Hadi Esmaeilzadeh Dblpaaxiaj} [organizer]; Sasa Misailovic {Sasa Misailovic Dblpaaxehde} [organizer]; Adrian Sampson {Adrian Sampson Dblpcfxebgb} [organizer]
+@session Programme | 
+@keynote Keynote by Song Han | Song Han {Song Han Dblpiaxiagyd}
+NAP: Noise-Based Sensitivity Analysis for Programs | Jesse Michel {Jesse Michel Dblpccfxefec}; Sahil Verma; Benjamin Sherman {Benjamin Sherman Dblpcafxhcdc}; Michael Carbin {Michael Carbin Dblpahxdbbj}
+Approximate Checkers | Abdulrahman Mahmoud {Abdulrahman Mahmoud Dblpbcgxahai}; Paul Reckamp {Paul Reckamp Dblpcjgxagbc}; Panqiu Tang; Christopher W. Fletcher {Christopher W. Fletcher Dblpcfxibgg}; Sarita V. Adve {Sarita V. Adve Dblpjhxebib}
+Co-Optimization of Optics, Architecture, and Vision Algorithms | Samuel Triest {Samuel Triest Dblpcicxijhb}; Daniel Nikolov {Daniel Nikolov Dblpcfixfjcd}; Jannick Rolland; Yuhao Zhu {Yuhao Zhu Dblphcxidbeyb}
+Identifying Optimal Parameters for Approximate Randomized Algorithms | Vimuth Fernando {Vimuth Fernando Dblpcdixfebj}; Keyur Joshi {Keyur Joshi Dblpcecxdjdcyb}; Darko Marinov {Darko Marinov Dblpeixdjbb}; Sasa Misailovic {Sasa Misailovic Dblpaaxehde}
+@invited Invited talk by Yipeng Huang | Yipeng Huang {Yipeng Huang Dblpbgixbjfd}
+@invited Invited talk by Yongjoo Park | Yongjoo Park {Yongjoo Park Dblphjxfid}

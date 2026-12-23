@@ -1,0 +1,60 @@
+# One row per programme item of WAX. Read by tools/import_items.py.
+year	kind	title	people	source
+2015	session	Organizers		https://sampa.cs.washington.edu/wax2015/program.html
+2015	talk	Organizing committee	Emery D. Berger [organizer]#98/4487;Luis Ceze [organizer]#95/5263;Kathryn S. McKinley [organizer]#m/KSMcKinley;Adrian Sampson [organizer]#25/4161;Ben Zorn [organizer]#z/BGZorn	https://sampa.cs.washington.edu/wax2015/program.html
+2015	session	Programme		https://sampa.cs.washington.edu/wax2015/program.html
+2015	paper	Statistical Information Processing: Extending the Limits of Approximate Computing	Sharad Malik#79/6934;Naveen Verma#90/2252;Subhasish Mitra#30/4561;Naresh R. Shanbhag#72/6310	https://sampa.cs.washington.edu/wax2015/program.html
+2015	paper	Approximating Outside the Processor	Phillip Stanley-Marbell#72/4861;Martin C. Rinard#r/MartinCRinard	https://sampa.cs.washington.edu/wax2015/program.html
+2015	paper	Approximating with Input Level Granularity	Parker Hill#180/8211;Michael A. Laurenzano#29/5459;Mehrzad Samadi#44/9256;Scott A. Mahlke#m/SAMahlke;Jason Mars#48/6796;Lingjia Tang#35/1464	https://sampa.cs.washington.edu/wax2015/program.html
+2015	talk	People are Approximate, Too	Emery D. Berger#98/4487	https://sampa.cs.washington.edu/wax2015/program.html
+2015	talk	Ground-Truth Quality	Adrian Sampson#25/4161	https://sampa.cs.washington.edu/wax2015/program.html
+2015	talk	Approximate Computation with Topaz	Sara Achour#152/5845	https://sampa.cs.washington.edu/wax2015/program.html
+2015	talk	Programming Uncertain <T>hings	Kathryn S. McKinley#m/KSMcKinley	https://sampa.cs.washington.edu/wax2015/program.html
+2015	talk	Exploring Goal-Oriented Adaptive Language (GOAL) Computing in Parallel GPU Architectures	Dan Connors#c/DanielAConnors	https://sampa.cs.washington.edu/wax2015/program.html
+2015	talk	Deterministic, Compile-Time Quality of Result Computation for Approximate Programs	Kendall Stewart#227/4221	https://sampa.cs.washington.edu/wax2015/program.html
+2015	talk	Mithra: Controlling Quality Tradeoffs in Approximate Acceleration	Hadi Esmaeilzadeh#00/809	https://sampa.cs.washington.edu/wax2015/program.html
+2015	talk	Axilog: Language Support for Approximate Hardware Design	Hadi Esmaeilzadeh#00/809	https://sampa.cs.washington.edu/wax2015/program.html
+2015	talk	Disciplined Inconsistency: Managing Disorder in Weakly Consistent Distributed Systems	James Bornholt#142/3208	https://sampa.cs.washington.edu/wax2015/program.html
+2015	talk	Why Are We So Afraid of Bad Quality?	Luis Ceze#95/5263	https://sampa.cs.washington.edu/wax2015/program.html
+2015	talk	Preventing Skynet (or at least understanding why it happened)	Ben Zorn#z/BGZorn	https://sampa.cs.washington.edu/wax2015/program.html
+2015	paper	Towards Automated Differential Program Verification for Approximate Computing	Shuvendu K. Lahiri#32/2903;Zvonimir Rakamaric#31/4458	https://sampa.cs.washington.edu/wax2015/program.html
+2015	paper	ACOCO: Adaptive Coding for Approximate Computing on Faulty Memories	Chu-Hsiang Huang#94/8197;Yao Li#96/13-7;Lara Dolecek#35/3690	https://sampa.cs.washington.edu/wax2015/program.html
+2015	paper	REACT: A Framework for Rapid Exploration of Approximate Computing Techniques	Mark Wyse#160/0674;Andre Baixo#144/4892;Thierry Moreau#87/3135;Bill Zorn#232/3136;James Bornholt#142/3208;Adrian Sampson#25/4161;Luis Ceze#95/5263;Mark Oskin#o/MarkOskin	https://sampa.cs.washington.edu/wax2015/program.html
+2015	paper	Colony of NPUs: Scaling the Efficiency of Neural Accelerators	Babak Zamirai#162/9983;Daya Shanker Khudia#48/10661;Mehrzad Samadi#44/9256;Scott A. Mahlke#m/SAMahlke	https://sampa.cs.washington.edu/wax2015/program.html
+2015	paper	Texture Cache Approximation on GPUs	Mark Sutherland#148/4025;Joshua San Miguel#157/2774;Natalie D. Enright Jerger#61/5482	https://sampa.cs.washington.edu/wax2015/program.html
+2015	paper	Approximate Program Synthesis	James Bornholt#142/3208;Emina Torlak#55/1457;Luis Ceze#95/5263;Dan Grossman#g/DanGrossman	https://sampa.cs.washington.edu/wax2015/program.html
+2016	session	Organizers		https://approximate.computer/wax2016/program/
+2016	talk	Organizing committee	Adrian Sampson [organizer]#25/4161;Luis Ceze [organizer]#95/5263;Hadi Esmaeilzadeh [organizer]#00/809;Ben Zorn [organizer]#z/BGZorn	https://approximate.computer/wax2016/program/
+2016	session	Programme		https://approximate.computer/wax2016/program/
+2016	keynote	Continuous Mobile Vision: Why and How to Perform Computer Vision on Video from a Wearable Device	Matthai Philipose#p/MPhilipose	https://approximate.computer/wax2016/program/
+2016	keynote	A Look at the Hardware: What Can Approximation Buy Us, and How Can We Cash In?	Naveen Verma#90/2252	https://approximate.computer/wax2016/program/
+2016	talk	Approximate Computing for Energy-Harvesting Sensor Nodes	Armin Alaghi#33/198	https://approximate.computer/wax2016/program/
+2016	talk	The Human Processing Unit (HPU) as a New Approximate Computing Substrate	Yuhao Zhu#72/8314-1	https://approximate.computer/wax2016/program/
+2016	talk	AxGames: Towards Crowdsourcing Quality Target Determination in Approximate Computing	Jongse Park#115/5952	https://approximate.computer/wax2016/program/
+2016	talk	CloudApp: Approximate Cloud Store for Multimedia	Djordje Jevdjic#97/11028	https://approximate.computer/wax2016/program/
+2016	paper	Synthesis of Quality Configurable Systems	Seogoo Lee#137/9256;Behzad Boroujerdian#199/8627;Lizy K. John#j/LizyKurianJohn;Andreas Gerstlauer#96/2951	https://approximate.computer/wax2016/program/
+2016	paper	Approximate Flash Storage: A Feasibility Study	Amir Rahmati#125/0358;Matthew Hicks#09/2334;Atul Prakash#	https://approximate.computer/wax2016/program/
+2016	paper	Approximate Computing and Microfluidic Cooling for Enhanced Machine Learning	Hardik Sharma#173/9814;William Wahby#139/6242;Thomas Sarvey#;Muhannad S. Bakir#52/7357;Hadi Esmaeilzadeh#00/809	https://approximate.computer/wax2016/program/
+2016	paper	WoCMan: Harnessing the Wisdom of the Crowds for High-Quality Estimates	Daniel W. Barowy#120/2091;Emery D. Berger#98/4487;Daniel G. Goldstein#46/9704;Siddharth Suri#96/3563	https://approximate.computer/wax2016/program/
+2016	paper	Approximate and Noisy Computing: Connections to the Information-Theory World	Frederic Sala#133/3602;Clayton Schoeny#161/8914;Lara Dolecek#35/3690	https://approximate.computer/wax2016/program/
+2016	paper	The Case for Compulsory Approximation	Adrian Sampson#25/4161	https://approximate.computer/wax2016/program/
+2016	talk	Approximate Sensing: Bringing Approximation to the Source	Mark Buckler#135/8701	https://approximate.computer/wax2016/program/
+2016	talk	End-to-end Quality Control in Approximate Computing	Yuhao Zhu#72/8314-1	https://approximate.computer/wax2016/program/
+2016	talk	Disciplined Inconsistency	Luis Ceze#95/5263	https://approximate.computer/wax2016/program/
+2016	talk	We Need a Handle on Approximate Computing Now!	Ben Zorn#z/BGZorn	https://approximate.computer/wax2016/program/
+2016	paper	Overcoming the Data-flow Limit on Parallelism with Structural Approximation	Vignesh Balaji#195/6444;Brandon Lucia#18/6801;Radu Marculescu#88/3494	https://approximate.computer/wax2016/program/
+2016	paper	CPSA: Compute Precisely Store Approximately	Animesh Jain#154/2959;Parker Hill#180/8211;Michael A. Laurenzano#29/5459;Md E. Haque#264/2801;Muneeb Khan#122/9974;Scott A. Mahlke#m/SAMahlke;Lingjia Tang#35/1464;Jason Mars#48/6796	https://approximate.computer/wax2016/program/
+2016	paper	DOT APPROX: Making a Case for Dynamic Online Training for Function Approximation Techniques	Aurangzeb#;Rudolf Eigenmann#e/RudolfEigenmann	https://approximate.computer/wax2016/program/
+2016	paper	Statistical Error Bounds for Data Parallel Applications	Parker Hill#180/8211;Michael A. Laurenzano#29/5459;Babak Zamirai#162/9983;Mehrzad Samadi#44/9256;Scott A. Mahlke#m/SAMahlke;Jason Mars#48/6796;Lingjia Tang#35/1464	https://approximate.computer/wax2016/program/
+2016	paper	Approximating to the Last Bit	Thierry Moreau#87/3135;Adrian Sampson#25/4161;Luis Ceze#95/5263;Mark Oskin#o/MarkOskin	https://approximate.computer/wax2016/program/
+2016	paper	Towards more Precision in Approximate Computing	Radha Venkatagiri#148/9587;Abdulrahman Mahmoud#126/0708;Sarita V. Adve#97/4181	https://approximate.computer/wax2016/program/
+2019	session	Organizers		https://pldi19.sigplan.org/home/WAX-2019
+2019	talk	Organizing committee	Ulya R. Karpuzcu [organizer]#89/5932;Michael Carbin [organizer]#07/3119;Luis Ceze [organizer]#95/5263;Hadi Esmaeilzadeh [organizer]#00/809;Sasa Misailovic [organizer]#00/4734;Adrian Sampson [organizer]#25/4161	https://pldi19.sigplan.org/home/WAX-2019
+2019	session	Programme		https://pldi19.sigplan.org/home/WAX-2019
+2019	keynote	Keynote by Song Han	Song Han#80/806-3	https://pldi19.sigplan.org/home/WAX-2019
+2019	paper	NAP: Noise-Based Sensitivity Analysis for Programs	Jesse Michel#225/4542;Sahil Verma#;Benjamin Sherman#205/7232;Michael Carbin#07/3119	https://pldi19.sigplan.org/home/WAX-2019
+2019	paper	Approximate Checkers	Abdulrahman Mahmoud#126/0708;Paul Reckamp#296/0612;Panqiu Tang#;Christopher W. Fletcher#25/8166;Sarita V. Adve#97/4181	https://pldi19.sigplan.org/home/WAX-2019
+2019	paper	Co-Optimization of Optics, Architecture, and Vision Algorithms	Samuel Triest#282/8971;Daniel Nikolov#258/5923;Jannick Rolland#;Yuhao Zhu#72/8314-1	https://pldi19.sigplan.org/home/WAX-2019
+2019	paper	Identifying Optimal Parameters for Approximate Randomized Algorithms	Vimuth Fernando#238/5419;Keyur Joshi#242/3932-1;Darko Marinov#48/3911;Sasa Misailovic#00/4734	https://pldi19.sigplan.org/home/WAX-2019
+2019	invited	Invited talk by Yipeng Huang	Yipeng Huang#168/1953	https://pldi19.sigplan.org/home/WAX-2019
+2019	invited	Invited talk by Yongjoo Park	Yongjoo Park#79/583	https://pldi19.sigplan.org/home/WAX-2019
